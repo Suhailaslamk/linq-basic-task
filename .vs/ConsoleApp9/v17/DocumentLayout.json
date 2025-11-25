@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\source\\repos\\firtsDotnetApp\\ConsoleApp9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8AA1D5-446F-4760-A4CB-641C35713358}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\acer\\source\\repos\\firtsdotnetapp\\consoleapp9\\consoleapp9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8AA1D5-446F-4760-A4CB-641C35713358}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B8AA1D5-446F-4760-A4CB-641C35713358}|ConsoleApp9\\ConsoleApp9.csproj|c:\\users\\acer\\source\\repos\\firtsdotnetapp\\consoleapp9\\consoleapp9\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B8AA1D5-446F-4760-A4CB-641C35713358}|ConsoleApp9\\ConsoleApp9.csproj|solutionrelative:consoleapp9\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\firtsDotnetApp\\ConsoleApp9\\ConsoleApp9\\Student.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Student.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\firtsDotnetApp\\ConsoleApp9\\ConsoleApp9\\Student.cs",
+              "RelativeToolTip": "ConsoleApp9\\Student.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:07:52.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\firtsDotnetApp\\ConsoleApp9\\ConsoleApp9\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp9\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\firtsDotnetApp\\ConsoleApp9\\ConsoleApp9\\Program.cs",
+              "RelativeToolTip": "ConsoleApp9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:38:32.743Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
